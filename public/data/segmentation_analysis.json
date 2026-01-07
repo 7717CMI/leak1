@@ -1,0 +1,39 @@
+{
+  "Europe": {
+    "By Component": {
+      "Hardware": {
+        "Sensors": {},
+        "Flow Meters": {},
+        "Pressure Transmitters": {},
+        "Data Acquisition Systems & Communications Modules": {}
+      },
+      "Software & Analytics": {
+        "Monitoring & Alert Systems": {},
+        "Cloud-Based Platforms & AI/ML Tools": {},
+        "GIS Integration": {},
+        "Predictive Leak Detection Software": {}
+      },
+      "Services": {
+        "Installation & Commissioning Services": {},
+        "Monitoring & Maintenance Services": {},
+        "Consulting; Auditing & Retrofitting Services": {}
+      }
+    },
+    "By Detection Technology": {},
+    "By Leak Detection Approach": {},
+    "By Operation": {},
+    "By Deployment Type": {},
+    "By End-User Industry": {},
+    "By Region": {
+      "Europe": {
+        "U.K.": {},
+        "Germany": {},
+        "Italy": {},
+        "France": {},
+        "Spain": {},
+        "Russia": {},
+        "Rest of Europe": {}
+      }
+    }
+  }
+}
